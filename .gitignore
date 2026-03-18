@@ -1,0 +1,4 @@
+bge-model/
+*.bin
+*.pth
+__pycache__/
